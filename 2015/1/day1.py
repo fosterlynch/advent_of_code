@@ -25,7 +25,7 @@ To what floor do the instructions take Santa?
 # ---- solution
 
 
-with open("./day1_input.txt","r") as f:
+with open("./day1_input.txt", "r") as f:
     file = f.read()
 
 print(len(file))
@@ -54,9 +54,8 @@ What is the position of the character that causes Santa to first enter the basem
 """
 
 
-
 floor = 0  # Ground floor
-for i,f in enumerate(file):
+for i, f in enumerate(file):
     if f == "(":
         floor += 1
     elif f == ")":
@@ -64,7 +63,5 @@ for i,f in enumerate(file):
     else:
         continue
     if floor < 0:
-        print(i+1) # there is a +1 offset per the instructions
+        print(i + 1)  # there is a +1 offset per the instructions
         break
-
-
